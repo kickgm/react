@@ -1,0 +1,44 @@
+{
+  "todos": [
+    {
+      "id": "0",
+      "text": "소희가 할일",
+      "done": true
+    },
+    {
+      "id": "1",
+      "text": "유진이가 다함",
+      "done": true
+    },
+    {
+      "id": "2",
+      "text": "주영가 할일",
+      "done": false
+    },
+    {
+      "id": "4",
+      "text": "유진이가 다함",
+      "done": true
+    },
+    {
+      "id": "10",
+      "text": "유진이가 다함",
+      "done": true
+    },
+    {
+      "id": "9",
+      "text": "모두가 할일",
+      "done": true
+    },
+    {
+      "id": "999",
+      "text": "케케케",
+      "done": true
+    },
+    {
+      "id": 1250,
+      "text": "🍔🍕!!점심!!🍟🌭",
+      "done": true
+    }
+  ]
+}
